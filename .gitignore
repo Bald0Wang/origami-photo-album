@@ -1,0 +1,46 @@
+# ============================================================
+# Privacy-First .gitignore — NEVER commit personal photos!
+# ============================================================
+
+# Raw personal photos folder (keep README.md as placeholder)
+raw-photos/*
+!raw-photos/README.md
+
+# Generated full-res photos, thumbnails & personal manifest
+photos/full/
+photos/thumbs/
+photos/manifest.js
+
+# Personal curation order & captions file
+order.json
+*.local.json
+
+# Prevent accidental commit of personal media anywhere in repo
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.heic
+*.heif
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.m4v
+*.mp3
+*.m4a
+
+# Allow intentional documentation preview assets only
+!docs/assets/**
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+__pycache__/
+*.pyc

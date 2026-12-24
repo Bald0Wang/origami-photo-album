@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "我的时光立体书",
+    "subtitle": "珍藏每一帧温暖时光",
+    "coverTop": "my memory",
+    "coverMain": "album",
+    "theme": "warm-winter"
+  },
+  "chapters": [
+    { "id": "ch1", "index": 1, "name": "第一章 · 启程", "sub": "初见风景与期待" },
+    { "id": "ch2", "index": 2, "name": "第二章 · 日常", "sub": "闪闪发光的小瞬间" },
+    { "id": "ch3", "index": 3, "name": "第三章 · 珍藏", "sub": "留给未来的回忆" }
+  ],
+  "photos": [
+    { "source": "IMG_0001.jpg", "chapterId": "ch1", "caption": "清晨出发的微光" },
+    { "source": "day2/IMG_0015.jpg", "chapterId": "ch2", "caption": "午后窗台的热茶" },
+    { "source": "IMG_0088.png", "chapterId": "ch3", "caption": "落日余晖下的合影" }
+  ]
+}
