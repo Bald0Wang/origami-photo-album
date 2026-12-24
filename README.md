@@ -4,6 +4,30 @@
 
 适合制作：**宝宝成长记录、旅行游记、婚礼/情侣纪念册、家庭年度回忆、毕业纪念、萌宠日记、摄影作品集**等任意主题电子相册。
 
+<p align="center">
+  <img src="docs/assets/preview.gif" alt="Origami Photo Album 3D 折纸立体书动态预览" width="760" />
+</p>
+
+> 🎬 **完整配音介绍视频（含 Edge TTS 旁白、八音盒背景音乐与隐私打码）**：[点击查看或下载 `docs/assets/intro-showcase.mp4`](docs/assets/intro-showcase.mp4)
+
+---
+
+## 🖼️ 效果预览
+
+### 1. 内置 6 套视觉主题（开箱即用 · 纯手绘 SVG 示例插画）
+
+![六套视觉主题预览：手绘暖冬、春日樱花、复古暗房、海岛明信片](docs/assets/themes-collage.jpg)
+
+| 封面与立体书开箱 | 全屏章节照片墙 |
+| :---: | :---: |
+| ![内置示例封面](docs/assets/demo-cover.png) | ![内置示例照片墙](docs/assets/demo-wall.png) |
+
+### 2. 真实相册案例展示（人物隐私已做打码保护）
+
+| 立体书跨页（已打码） | 暖阳早教页（横竖自适应拍立得） | 全屏成长手账照片墙 |
+| :---: | :---: | :---: |
+| ![实拍案例跨页（已打码）](docs/assets/case-spread-0.jpg) | ![实拍案例早教页](docs/assets/case-spread-7.jpg) | ![实拍案例全屏照片墙](docs/assets/case-photo-wall.jpg) |
+
 ---
 
 ## ✨ 核心特性
@@ -129,6 +153,8 @@ python3 -m http.server 8080
 
 ```text
 origami-photo-album/
+├── docs/
+│   └── assets/                     # README 展示图片、GIF 预览与脱敏介绍视频
 ├── index.html                      # 3D 立体书 + 照片墙 + 灯箱 + 6 套主题 + 本地选图
 ├── .gitignore                      # 严格忽略所有私人照片、缩略图与个人清单
 ├── raw-photos/                     # 放置你的原始照片（除 README.md 外全部 gitignore）
